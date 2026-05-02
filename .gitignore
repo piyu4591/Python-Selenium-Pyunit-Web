@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Test Results
+screenshots/*.png
+logs/*.log
+reports/*.html
+allure-results/
+test-results/
+.pytest_cache/
+htmlcov/
+allure-report/
+.coverage
+screenshots/
+logs/
+reports/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
